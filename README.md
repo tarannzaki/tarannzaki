@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./orbit.gif" alt="A disk of rose and ivory light orbiting a black hole">
+  <img width="100%" src="./orbit.gif?v=blue" alt="A blue-white disk of light orbiting a black hole">
 </p>
 
 <h1 align="center">Taran Podala</h1>
